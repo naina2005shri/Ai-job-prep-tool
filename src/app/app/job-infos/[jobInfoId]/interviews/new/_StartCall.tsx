@@ -65,7 +65,7 @@ export function StartCall({
       updateInterview(interviewId, { duration: durationRef.current })
     }
     router.push(`/app/job-infos/${jobInfo.id}/interviews/${interviewId}`)
-  }, [interviewId, readyState, router, jobInfo.id])
+  }, [interviewId, readyState, jobInfo.id])
 
   if (readyState === VoiceReadyState.IDLE) {
     return (
